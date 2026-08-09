@@ -1,0 +1,16 @@
+Product FAQ: CloudSuite Analytics Platform
+
+1. Plans
+CloudSuite is available in three tiers: Starter, Professional, and Enterprise. Starter includes core dashboards for up to 5 users. Professional adds scheduled reports and API access for up to 50 users. Enterprise adds unlimited users, dedicated support, and advanced governance controls.
+
+2. Single Sign-On (SSO)
+SSO via SAML 2.0 and OpenID Connect is available on the Enterprise plan. Professional plan customers can request SSO as a paid add-on. SSO is not available on the Starter plan.
+
+3. Data Retention
+Starter and Professional plans retain data for 90 days. Enterprise plans support configurable retention up to 7 years for compliance purposes.
+
+4. API Rate Limits
+Professional plan API access is limited to 1,000 requests per hour. Enterprise plans include configurable rate limits negotiated per contract.
+
+5. Support Contact
+For sales questions, contact sales@example.com. For technical support, contact support@example.com.

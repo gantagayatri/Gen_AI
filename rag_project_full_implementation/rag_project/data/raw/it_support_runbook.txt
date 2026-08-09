@@ -1,0 +1,16 @@
+IT Support Runbook: Common Issues
+
+1. VPN Connectivity
+If the VPN client fails to connect after a Windows update, first restart the VPN client service. If the issue persists, uninstall and reinstall the client from the software portal. VPN issues that persist after these steps should be logged as a support ticket with priority P3.
+
+2. Password Resets
+Employees can reset their own password via the self-service portal at password.example.com. Password resets typically take effect within 5 minutes. If a lockout persists beyond 15 minutes, contact the helpdesk directly at ext. 4100.
+
+3. Laptop Provisioning
+New employee laptops are provisioned within 3 business days of a request being submitted through the onboarding system. Delays beyond 3 business days should be escalated to the IT service desk manager.
+
+4. Software Installation Requests
+Standard software from the approved catalog can be self-installed via the Company Software Center. Non-catalog software requires a request ticket and manager approval before installation.
+
+5. Contact
+For urgent IT issues, contact the helpdesk at it-support@example.com or ext. 4100.

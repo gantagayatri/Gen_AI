@@ -1,0 +1,9 @@
+ticket_id,requester_name,requester_email,description,priority,status
+T-1001,Amit Shah,amit.shah@example.com,VPN disconnects every few minutes after update,P3,Open
+T-1002,Rina Kapoor,rina.kapoor@example.com,Cannot access shared drive,P2,In Progress
+T-1003,Devon Clarke,devon.clarke@example.com,New laptop provisioning delayed,P3,Open
+T-1004,Sara Malik,sara.malik@example.com,Password reset link not received,P4,Resolved
+T-1005,Lee Zhang,lee.zhang@example.com,Software Center install failing,P3,Open
+T-1006,Priya Nair,priya.nair@example.com,Call me at 555-234-8890 about my request,P4,Open
+T-1007,Omar Haddad,omar.haddad@example.com,Requesting SSO for Professional plan account,P3,Open
+T-1008,Grace Kim,grace.kim@example.com,Annual leave balance looks incorrect,P4,Open
